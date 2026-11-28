@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    a + a {
+        margin-left: 32px;
+    }
+</style>
+<body>
+    <div>
+        <h1>Экскурсия в ИКИТ СВО</h1>
+        <a href="https://github.com/NotF1LIN/task-01">Программа</a>
+        <a href="https://auto.ru/cars/used/sale/mercedes/c_klasse/1132816851-bb52eaaf/">Лаборатория</a>
+        <a href="https://youtu.be/-ZjMlsw-e9w?si=gQREJYki-da2RZ5U">Запись</a>
+    </div>
+    <div>
+        <h3>Познакомтесь с ИКИТ </h3>
+        <!-- <br> -->
+        <p>Экскурсия для школьников и студентов, которые хотят узнать больше об учебе, проектах и лабораториях института.</p>
+        <!-- <br> -->
+        <p><strong>Дата:</strong>18 октября 15:00</p>
+        <p><strong>Место встречи:</strong>Курилка у ИКИТ</p>
+    </div>
+    <div>
+        <h3>Что покажем</h3>
+        <ul>
+            <li>Учебные аудитории и компьютерные классы</li>
+            <li>Студенческие проекты</li>
+            <li>Лабораторию разработки</li>
+        </ul>
+    </div>
+    <div>
+        <h3>Програма экскурсии</h3>
+        <ol>
+            <li>Встреча учасников</li>
+            <li>Рассказ о ИКИТ и направлениях подготовки</li>
+            <li>Посещение лаборатории</li>
+            <li>Ответы на вопросы</li>
+        </ol>
+    </div>
+    <div>
+        <img src="IKIT.jpg" alt="ИКИТ" width="400px" height="">
+        <br>
+        <p>Здесь студенты создают учебные проекты, изучают программирование и готовятся к работе в команде</p>
+    </div>
+    <div>
+        <h3>Важно</h3>
+        <!-- <br> -->
+        <p>Студентам нужно взять с собой студенческий билет</p>
+    </div>
+    <div>
+        <h3>Запись на экскурсию</h3>
+        <label for="full-name">ФИО:</label>
+        <input type="text" id="full-name" name="full-name" placeholder="Иван Иванов">
+        <label for="Email">Email</label>
+        <input type="Email" id="Email" name="Email" placeholder="ivan@example.com">
+        <p>
+            <label for="course">Курс</label><br>
+            <select id="course" name="course">
+            <option value="school">Школьник</option>
+            <option value="1">1 курс</option>
+            <option value="2">2 курс</option>
+            <option value="3">3 курс</option>
+            <option value="4">4 курс</option>
+            </select>
+        </p>
+        <p>
+            Формат участия<br>
+            <label><input type="radio" name="format" value="in-person" required> Очно</label>
+            <label><input type="radio" name="format" value="online"> Онлайн</label>
+        </p>
+        <p>
+            <label for="question">Вопрос организаторам</label><br>
+            <textarea id="question" name="question" rows="4" cols="48"></textarea>
+        </p>
+        <p>
+            <label>
+            <input type="checkbox" name="consent" required>
+            Согласен на обработку данных для записи на экскурсию
+            </label>
+        </p>
+            <button type="submit">Записаться</button>
+            <button type="reset">Очистить форму</button>
+    </div>
+    <p>Вопросы: <a href="mailto:tour@example.com">tour@example.com</a></p>
+
+</body>
+</html>
